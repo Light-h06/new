@@ -1,0 +1,56 @@
+ body {
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url('https://img.freepik.com/premium-psd/background-pattern-design-best-quality-hyper-realistic-wallpaper-image-banner-template_643360-388289.jpg');
+      /* background: #f0f4f8; */
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      /* color: #333; */
+      margin-bottom: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      text-align: center;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    th {
+      background-color: #0078d4;
+      color: white;
+      font-size: 16px;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9fbfc;
+    }
+
+    td.activity {
+      font-weight: bold;
+      color: black;
+    }
+
+    td.free {
+      color: #aaa;
+    }
+    #main {
+      text-align: center;
+      font-size: 18px;
+      color: red;
+      margin-top: 20px;
+    }
+    .use{
+      font-size: 2em;
+      color: black;
+    }
